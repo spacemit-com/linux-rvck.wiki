@@ -1,0 +1,158 @@
+Welcome to SpacemiT linux rvck wiki!
+
+This wiki page is dedicated for collecting information of SpacemiT SoC upstream supported in rvck linux kernel.
+
+== Upstream Status ==
+
+=== K1 SoC ===
+
+{| class="wikitable" style="margin:auto" 
+!colspan="7" | Spacemit K1 SoC
+|-
+! Component !! Submitted !! Status !! Link !! Accept !! Owner !! Comments
+|-
+!colspan="7" | Phase one
+|-
+| Basic DT || m/d || N/A || x || N/A || - ||
+|-
+| Memory Bus || m/d || N/A || x || N/A || - ||
+|-
+| Pinctrl || m/d || N/A || x || N/A || - ||
+|-
+| GPIO || m/d || N/A  || x || N/A || - ||
+|-
+| Clock || m/d || N/A  || x || N/A || - ||
+|-
+| Reset || m/d || N/A || x || N/A || - ||
+|-
+| Power Domain || m/d || N/A || x || N/A || - ||
+|-
+| I2C || m/d || N/A  || x || N/A || - ||
+|-
+| PWM || m/d  || N/A || x || N/A || - ||
+|-
+| Timer || m/d || N/A || x || N/A || - ||
+|-
+| UART || m/d || N/A || x || N/A || - ||
+|-
+| SPI || m/d || N/A|| x || N/A || - ||
+|-
+| QSPI || m/d || N/A || x || N/A || - ||
+|-
+| RTC(p1) || m/d || N/A || x || N/A || - ||
+|-
+| DMA || m/d || N/A || x || N/A || - ||
+|-
+!colspan="7" | Phase two
+|-
+| PMIC(p1) || m/d || N/A || x || N/A || - ||
+|-
+| SDHCI(eMMC) || m/d || N/A || x || N/A || - ||
+|-
+| SDHCI(SD/SDIO) || m/d || N/A || x || N/A || - ||
+|-
+| GMAC(eth) || m/d || N/A || x || N/A || - ||
+|-
+| USB2.0 || m/d || N/A || x || N/A || - ||
+|-
+| USB3.0 || m/d || N/A || x] || N/A || - ||
+|-
+| PCIe || m/d || N/A || x || N/A || - ||
+|-
+| Thermal || m/d || N/A || x || N/A || - ||
+|-
+| Cpufreq || m/d || N/A || x || N/A || - ||
+|-
+!colspan="7" | Phase three
+|-
+| Audio || m/d || N/A || x || N/A || - ||
+|-
+| Display || m/d || N/A || x || N/A || - ||
+|-
+| GPU || m/d || N/A || x || N/A || - ||
+|-
+| VPU || m/d || N/A || x || N/A || - ||
+|-
+| ISP || m/d || N/A || x || N/A || - ||
+|-
+| G2D || m/d || N/A || x || N/A || - ||
+|-
+| Crypto || m/d || N/A || x || N/A || - ||
+|}
+
+
+=== K3 SoC ===
+
+{| class="wikitable" style="margin:auto" 
+!colspan="7" | Spacemit K3 SoC
+|-
+! Component !! Submitted !! Status !! Link !! Accept !! Owner !! Comments
+|-
+!colspan="7" | Phase one
+|-
+| Basic DT || m/d || N/A || x || N/A || - ||
+|-
+| Pinctrl || m/d || N/A || x || N/A || - ||
+|-
+| GPIO || m/d || N/A  || x || N/A || - ||
+|-
+| Clock || m/d || N/A  || x || N/A || - ||
+|-
+| Reset || m/d || N/A || x || N/A || - ||
+|-
+| Power Domain || m/d || N/A || x || N/A || - ||
+|-
+| I2C || m/d || N/A || x || N/A || - ||
+|-
+| PWM || m/d || N/A || x || N/A || - ||
+|-
+| Timer || m/d || N/A || x || N/A || - ||
+|-
+| UART || m/d || N/A || x || N/A || - ||
+|-
+| SPI || m/d || N/A || x || N/A || - ||
+|-
+| QSPI || m/d || N/A || x || N/A || - ||
+|-
+| RTC(p1) || m/d || N/A || x || N/A || - ||
+|-
+| DMA || m/d || N/A || x || N/A || - ||
+|-
+!colspan="7" | Phase two
+|-
+| PMIC(p1) || m/d || N/A || x || N/A || - || -
+|-
+| SDHCI(eMMC) || m/d || N/A || x || N/A || - ||
+|-
+| SDHCI(SD/SDIO) || m/d || N/A ||  x || N/A || - ||
+|-
+| GMAC(eth) || m/d6 || N/A || x ||N/A || - ||
+|-
+| USB2.0 || m/d || N/A || x || N/A || - ||
+|-
+| USB3.0/PCIe DTS || m/d || N/A || x || N/A || - ||
+|-
+| PCIe || m/d || N/A || x || N/A || - ||
+|-
+| PCIe-Phy || m/d || N/A || x || N/A || - ||
+|-
+| Thermal || m/d || N/A || x || N/A || - ||
+|-
+| Cpufreq || m/d || N/A || x || N/A || - ||
+|-
+| UFS storage || m/d || N/A || x || N/A || - ||
+|-
+!colspan="7" | Phase three
+|-
+| Audio || m/d || N/A || x || N/A || - ||
+|-
+| Display || m/d || WIP || x || N/A || - ||
+|-
+| GPU || m/d || WIP || x || N/A || - ||
+|-
+| VPU || m/d || N/A || x || N/A || - ||
+|-
+| G2D || m/d || N/A || x || N/A || - ||
+|}
+
+
