@@ -128,9 +128,9 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | GMAC(eth) || m/d6 || N/A || x ||N/A || - ||
 |-
-| USB2.0 || 07/23/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/323/commits PR #323] || N/A || Encrow ||
+| USB2.0 || 07/23/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/323 PR #323] || [https://github.com/RVCK-Project/rvck/pull/323 rvck] || encrow ||
 |-
-| USB3.0 || 07/23/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/323/commits PR #323] || N/A || Encrow ||
+| USB3.0 || 07/23/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/323 PR #323] || [https://github.com/RVCK-Project/rvck/pull/323 rvck] || encrow ||
 |-
 | PCIe || m/d || N/A || x || N/A || - ||
 |-
