@@ -116,7 +116,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | RTC(p1) || m/d || N/A || x || N/A || - ||
 |-
-| DMA || m/d || N/A || x || N/A || - ||
+| DMA || 08/04/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/321 PR #321] || [https://github.com/RVCK-Project/rvck/pull/321 rvck] || encrow ||
 |-
 !colspan="7" | Phase two
 |-
