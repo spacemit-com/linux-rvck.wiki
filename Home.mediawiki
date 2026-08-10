@@ -21,7 +21,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | GPIO || m/d || N/A  || x || N/A || - ||
 |-
-| Clock || m/d || N/A  || x || N/A || - ||
+| Clock || 12/30/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/171 PR #171] || [https://github.com/RVCK-Project/rvck/pull/171 rvck] || kevin ||
 |-
 | Reset || m/d || N/A || x || N/A || - ||
 |-
