@@ -49,7 +49,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | SDHCI(eMMC) || m/d || N/A || x || N/A || - ||
 |-
-| SDHCI(SD/SDIO) || m/d || N/A || x || N/A || - ||
+| SDHCI(SD/SDIO) || 02/01/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/200 PR #200] || [https://github.com/RVCK-Project/rvck/pull/200 rvck] || kevin ||
 |-
 | GMAC(eth) || 02/01/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/200 PR #200] || [https://github.com/RVCK-Project/rvck/pull/200 rvck] || kevin ||
 |-
