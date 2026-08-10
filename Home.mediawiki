@@ -13,7 +13,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 !colspan="7" | Phase one
 |-
-| Basic DT || m/d || N/A || x || N/A || - ||
+| Basic DT || 12/03/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/168 PR #168] || [https://github.com/RVCK-Project/rvck/pull/168 rvck] || kevin ||
 |-
 | Memory Bus || m/d || N/A || x || N/A || - ||
 |-
