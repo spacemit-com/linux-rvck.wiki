@@ -39,13 +39,13 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | QSPI || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/64 PR #64] || [https://github.com/RVCK-Project/rvck-olk/pull/64 rvck] || kevin ||
 |-
-| RTC(p1) || m/d || N/A || x || N/A || - ||
+| RTC(p1) || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/68 PR #68] || [https://github.com/RVCK-Project/rvck-olk/pull/68 rvck] || kevin ||
 |-
 | DMA || 08/04/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/321 PR #321] || [https://github.com/RVCK-Project/rvck/pull/321 rvck] || encrow ||
 |-
 !colspan="7" | Phase two
 |-
-| PMIC(p1) || m/d || N/A || x || N/A || - ||
+| PMIC(p1) || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/68 PR #68] || [https://github.com/RVCK-Project/rvck-olk/pull/68 rvck] || kevin ||
 |-
 | SDHCI(eMMC) || m/d || N/A || x || N/A || - ||
 |-
@@ -120,7 +120,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 !colspan="7" | Phase two
 |-
-| PMIC(p1) || m/d || N/A || x || N/A || - || -
+| PMIC(p1) || 02/01/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/200 PR #200] || [https://github.com/RVCK-Project/rvck/pull/200 rvck] || kevin ||
 |-
 | SDHCI(eMMC) || m/d || N/A || x || N/A || - ||
 |-
