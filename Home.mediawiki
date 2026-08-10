@@ -33,7 +33,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
-| UART || 03/26/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/18 PR #18] || [https://github.com/RVCK-Project/rvck-olk/pull/18 rvck] || kevin ||
+| UART || 03/26/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/167 PR #167] || [https://github.com/RVCK-Project/rvck/pull/167 rvck] || kevin ||
 |-
 | SPI || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/62 PR #62] || [https://github.com/RVCK-Project/rvck-olk/pull/62 rvck] || kevin ||
 |-
