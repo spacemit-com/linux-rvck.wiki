@@ -35,9 +35,9 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | UART || 03/26/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/18 PR #18] || [https://github.com/RVCK-Project/rvck-olk/pull/18 rvck] || kevin ||
 |-
-| SPI || m/d || N/A|| x || N/A || - ||
+| SPI || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/62 PR #62] || [https://github.com/RVCK-Project/rvck-olk/pull/62 rvck] || kevin ||
 |-
-| QSPI || m/d || N/A || x || N/A || - ||
+| QSPI || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/64 PR #64] || [https://github.com/RVCK-Project/rvck-olk/pull/64 rvck] || kevin ||
 |-
 | RTC(p1) || m/d || N/A || x || N/A || - ||
 |-
@@ -102,7 +102,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
-| I2C || m/d || N/A || x || N/A || - ||
+| I2C || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/61 PR #61] || [https://github.com/RVCK-Project/rvck-olk/pull/61 rvck] || kevin ||
 |-
 | PWM || m/d || N/A || x || N/A || - ||
 |-
