@@ -92,9 +92,9 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | Basic DT || 12/30/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/171 PR #171] || [https://github.com/RVCK-Project/rvck/pull/171 rvck] || kevin ||
 |-
-| Pinctrl || m/d || N/A || x || N/A || - ||
+| Pinctrl || 02/01/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/61 PR #61] || [https://github.com/RVCK-Project/rvck-olk/pull/61 rvck] || kevin ||
 |-
-| GPIO || m/d || N/A  || x || N/A || - ||
+| GPIO || 02/01/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/61 PR #61] || [https://github.com/RVCK-Project/rvck-olk/pull/61 rvck] || kevin ||
 |-
 | Clock || 12/30/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/171 PR #171] || [https://github.com/RVCK-Project/rvck/pull/171 rvck] || kevin ||
 |-
