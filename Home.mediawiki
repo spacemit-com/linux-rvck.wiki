@@ -55,7 +55,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | USB2.0 || m/d || N/A || x || N/A || - ||
 |-
-| USB3.0 || m/d || N/A || x] || N/A || - ||
+| USB3.0 || m/d || N/A || x || N/A || - ||
 |-
 | PCIe || m/d || N/A || x || N/A || - ||
 |-
