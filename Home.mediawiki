@@ -27,7 +27,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
-| I2C || 02/01/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/200 PR #200] || [https://github.com/RVCK-Project/rvck/pull/200 rvck] || kevin ||
+| I2C || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/61 PR #61] || [https://github.com/RVCK-Project/rvck-olk/pull/61 rvck] || kevin ||
 |-
 | PWM || m/d  || N/A || x || N/A || - ||
 |-
