@@ -104,7 +104,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | I2C || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/61 PR #61] || [https://github.com/RVCK-Project/rvck-olk/pull/61 rvck] || kevin ||
 |-
-| PWM || m/d || N/A || x || N/A || - ||
+| PWM || 08/25/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/319 PR #319] || [https://github.com/RVCK-Project/rvck/pull/319 rvck] || encrow ||
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
