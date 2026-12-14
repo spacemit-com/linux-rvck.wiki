@@ -47,7 +47,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | PMIC(p1) || 08/13/2025 || '''Merged''' || [https://github.com/RVCK-Project/rvck-olk/pull/68 PR #68] || [https://github.com/RVCK-Project/rvck-olk/pull/68 rvck] || kevin ||
 |-
-| SDHCI(eMMC) || m/d || N/A || x || N/A || - ||
+| SDHCI(eMMC) || 02/01/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/200 PR #200] || [https://github.com/RVCK-Project/rvck/pull/200 rvck] || kevin ||
 |-
 | SDHCI(SD/SDIO) || 02/01/2026 || '''Merged''' || [https://github.com/RVCK-Project/rvck/pull/200 PR #200] || [https://github.com/RVCK-Project/rvck/pull/200 rvck] || kevin ||
 |-
